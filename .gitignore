@@ -1,0 +1,13 @@
+# MATLAB
+*.asv
+*.m~
+*.autosave
+slprj/
+# generated outputs when running scripts locally
+*.mat
+!results/tables/*.xlsx
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
